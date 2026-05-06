@@ -12,5 +12,5 @@
 - Power BI
 
 ## Projects
-- Sales Dashboard
-- Student Management System
+- Club Directory Management System
+  
